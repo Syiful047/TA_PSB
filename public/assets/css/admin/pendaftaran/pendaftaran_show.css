@@ -1,0 +1,185 @@
+/* =========================================================
+ADMIN SHOW PAGE - MODERN UI
+========================================================= */
+
+/* HEADER */
+.admin-show-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.admin-show-header h2 {
+    font-size: 28px; /* Ukuran besar huruf judul */
+    font-weight: 700; /* Ketebalan huruf (700 = Bold) */
+    margin-bottom: 1rem; /* Jarak spasi ke bawah (setara mb-4) */
+}
+
+.admin-show-back {
+    background: #6c757d;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.admin-show-back:hover {
+    background: #5a6268;
+}
+
+/* CARD */
+.admin-show-card {
+    background: white;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+/* PROFILE */
+.admin-show-profile {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.admin-show-profile h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+/* FOTO */
+.admin-show-photo img {
+    width: 120px;
+    height: 160px; /* rasio 3:4 */
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #f1f1f1;
+}
+
+.admin-show-no-photo {
+    width: 130px;
+    height: 130px;
+    background: #f1f1f1;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+    font-size: 13px;
+}
+
+/* BADGE */
+.badge-status {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.badge-success {
+    background: #28a745;
+    color: white;
+}
+
+.badge-danger {
+    background: #dc3545;
+    color: white;
+}
+
+.badge-warning {
+    background: #ffc107;
+    color: black;
+}
+
+/* GRID DATA */
+.admin-show-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.admin-show-item {
+    background: #fafafa;
+    padding: 12px 15px;
+    border-radius: 10px;
+}
+
+.admin-show-item label {
+    font-size: 12px;
+    color: #888;
+}
+
+.admin-show-item p {
+    font-weight: 600;
+    margin-top: 3px;
+}
+
+.admin-show-item.full {
+    grid-column: span 2;
+}
+
+/* DOKUMEN */
+.admin-show-doc {
+    margin-top: 30px;
+}
+
+.admin-show-doc h4 {
+    margin-bottom: 15px;
+}
+
+/* GRID DOKUMEN */
+.admin-show-doc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 15px;
+}
+
+.admin-show-doc-card {
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.admin-show-doc-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.admin-show-doc-card p {
+    font-size: 13px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+/* GAMBAR DOKUMEN */
+.admin-show-doc-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .admin-show-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-show-profile {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+
+    .admin-show-photo {
+        align-self: center;
+    }
+}

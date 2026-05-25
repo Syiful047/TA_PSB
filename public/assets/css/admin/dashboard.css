@@ -1,0 +1,105 @@
+/* ==========================================================================
+   ===== DASHBOARD UTAMA (ISOLATED) =====
+   ========================================================================== */
+
+/* 🔥 UBAH DESAIN JUDUL (WARNA, UKURAN, STRUKTUR) DI SINI */
+.admin-dashboard .judul-dashboard {
+    font-size: 28px; /* Ukuran besar huruf judul */
+    font-weight: 700; /* Ketebalan huruf (700 = Bold) */
+    margin-bottom: 1rem; /* Jarak spasi ke bawah (setara mb-4) */
+}
+
+.admin-dashboard .dashboard-cards {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+/* CARD GLOBAL - Spesifik milik dashboard saja 🌟 */
+.admin-dashboard .dashboard-card {
+    padding: 20px;
+    box-shadow: var(--shadow-md);
+    border-radius: var(
+        --border-radius
+    ); /* Mengikuti kelengkungan global: 14px */
+    overflow: hidden;
+    min-height: 100px;
+    border: none;
+}
+
+/* TEXT CARD */
+.admin-dashboard .dashboard-card h4 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    opacity: 0.9;
+}
+
+.admin-dashboard .dashboard-card p {
+    font-size: 26px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* WARNA STATUS CARD - Diselaraskan dengan sistem warna aplikasi */
+.admin-dashboard .card-total {
+    background: #1e40af; /* Biru gelap premium */
+    color: var(--white);
+}
+.admin-dashboard .card-diterima {
+    background: var(--primary); /* Menggunakan hijau utama Anda */
+    color: var(--white);
+}
+.admin-dashboard .card-ditolak {
+    background: var(--danger); /* Menggunakan merah danger global */
+    color: var(--white);
+}
+.admin-dashboard .card-proses {
+    background: #f59e0b; /* Amber/Orange-Kuning modern */
+    color: var(--white);
+}
+
+/* ================= CHART ================= */
+.admin-dashboard .chart-container {
+    width: 400px;
+    max-width: 100%;
+    margin-top: 20px;
+}
+
+/* =========================
+SMOOTH PAGE TRANSITION
+========================= */
+
+.smoot-content {
+    opacity: 1;
+
+    animation: pageReveal 0.7s cubic-bezier(0.22, 0.61, 0.36, 1);
+
+    transition:
+        opacity 0.35s ease,
+        transform 0.35s ease;
+}
+
+/* SAAT PINDAH HALAMAN */
+.smoot-content.fade-out {
+    opacity: 0;
+
+    transform: translateY(10px);
+}
+
+/* ANIMATION */
+@keyframes pageReveal {
+    from {
+        opacity: 0;
+
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}

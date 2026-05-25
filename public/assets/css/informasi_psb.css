@@ -1,0 +1,352 @@
+/* ================================
+   ROOT VARIABLES
+================================ */
+:root {
+    --primary: #2e7d32;
+    --primary-light: #e8f5e9;
+    --text-main: #333;
+    --text-muted: #666;
+    --bg-body: #f4f7f6;
+    --card-bg: #ffffff;
+    --border-color: #edf2f7;
+
+    --shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    --radius-lg: 16px;
+    --radius-md: 10px;
+
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ================================
+   HEADER
+================================ */
+.page-header {
+    text-align: center;
+    padding: 30px 20px 40px;
+}
+
+.page-header h1 {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: var(--primary);
+}
+
+.page-header p {
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 16px;
+    color: var(--text-muted);
+}
+
+/* ================================
+   GRID
+================================ */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+/* ================================
+   CARD
+================================ */
+.card {
+    display: flex;
+    flex-direction: column;
+
+    margin-bottom: 30px;
+    padding: 28px;
+
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+
+    transition: var(--transition);
+}
+
+/* VARIANT */
+.highlight {
+    grid-column: span 2;
+    border: 2px solid var(--primary);
+    background: linear-gradient(to bottom right, #fff, var(--primary-light));
+}
+
+.full-card {
+    grid-column: span 2;
+}
+
+/* ================================
+   BROSUR
+================================ */
+.brosur-container {
+    max-height: 400px;
+    margin: 20px 0;
+    overflow-y: auto;
+
+    border: 2px solid var(--border-color);
+    border-radius: var(--radius-md);
+
+    scrollbar-width: thin;
+    scrollbar-color: var(--primary) transparent;
+}
+
+.brosur-container img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.brosur-text {
+    margin-bottom: 15px;
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: center;
+    color: var(--text-muted);
+}
+
+/* ================================
+   CONTENT SECTION
+================================ */
+.section-block {
+    margin-bottom: 24px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.section-block:last-child {
+    margin-bottom: 0;
+    border-bottom: none;
+}
+
+.section-block h3 {
+    margin-bottom: 12px;
+    font-size: 20px;
+    color: var(--primary);
+}
+
+.section-block p {
+    font-size: 15px;
+    color: var(--text-muted);
+}
+
+/* ================================
+   LIST & ICON
+================================ */
+.card ul,
+.card ol {
+    padding-left: 20px;
+    font-size: 14px;
+    color: #444;
+}
+
+.card li {
+    margin-bottom: 8px;
+}
+
+.card i {
+    margin-right: 8px;
+    color: var(--primary);
+}
+
+/* TITLE CARD */
+.card h2 {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* ================================
+   TABLE
+================================ */
+.table-wrapper {
+    margin: 15px 0;
+    overflow-x: auto;
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.table th {
+    padding: 14px;
+    text-align: left;
+    font-weight: 600;
+
+    color: #fff;
+    background: var(--primary);
+}
+
+.table td {
+    padding: 12px 14px;
+    background: #fff;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.table tr:last-child td {
+    border-bottom: none;
+}
+
+/* ===== JADWAL MODERN ===== */
+.jadwal-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-top: 15px;
+}
+
+.jadwal-item {
+    background: #fff;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.jadwal-item:hover {
+    transform: translateY(-3px);
+}
+
+.jadwal-item h4 {
+    font-size: 16px;
+    color: var(--primary);
+    margin-bottom: 6px;
+}
+
+.jadwal-item p {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.jadwal-item span {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+/* ================================
+   BUTTON
+================================ */
+.btn-primary {
+    display: inline-block;
+    padding: 12px 24px;
+
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+
+    color: #fff;
+    background: var(--primary);
+    border-radius: var(--radius-md);
+
+    transition: var(--transition);
+}
+
+.btn-primary:hover {
+    background: #1b5e20;
+    box-shadow: 0 4px 12px rgba(46, 125, 50, 0.3);
+}
+
+/* ================================
+   METODE
+================================ */
+.metode {
+    margin-top: 15px;
+    padding: 16px;
+
+    background: var(--primary-light);
+    border-left: 4px solid var(--primary);
+    border-radius: var(--radius-md);
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .card {
+        margin-bottom: 16px;
+        padding: 18px;
+    }
+
+    .card h2 {
+        font-size: 18px;
+    }
+
+    .page-header {
+        padding: 40px 16px 25px;
+    }
+
+    .page-header h1 {
+        font-size: 20px;
+        line-height: 1.3;
+    }
+
+    .page-header p {
+        font-size: 13px;
+    }
+
+    .highlight,
+    .full-card {
+        grid-column: span 1;
+    }
+
+    .section-block {
+        margin-bottom: 18px;
+        padding-bottom: 14px;
+    }
+
+    .section-block h3 {
+        font-size: 16px;
+    }
+
+    .section-block p {
+        font-size: 13px;
+    }
+
+    .table {
+        font-size: 12px;
+    }
+
+    .table th,
+    .table td {
+        padding: 8px;
+    }
+
+    .btn-primary {
+        width: 100%;
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .metode {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .brosur-container {
+        max-height: 60vh;
+        padding: 5px;
+    }
+
+    .brosur-text {
+        font-size: 13px;
+        padding: 0 12px;
+        line-height: 1.5;
+    }
+
+    .jadwal-container {
+        grid-template-columns: 1fr;
+    }
+}

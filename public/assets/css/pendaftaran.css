@@ -1,0 +1,174 @@
+.container-form {
+    display: flex;
+    justify-content: center;
+    padding: 60px 200px;
+}
+
+.form-card {
+    width: 100%;
+    padding: 30px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.form-card > p {
+    text-align: center;
+}
+
+/* =========================
+   FORM DISABLED
+========================= */
+.form-disabled {
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+
+.form-disabled input,
+.form-disabled textarea,
+.form-disabled select,
+.form-disabled button {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* =========================
+   TITLE
+========================= */
+h2 {
+    text-align: center;
+    font-weight: 700;
+    font-size: 30px;
+    color: #2e7d32;
+}
+
+h3 {
+    margin-top: 25px;
+    color: #333;
+}
+
+/* =========================
+   FORM
+========================= */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #4caf50;
+    outline: none;
+}
+
+/* =========================
+   GRID
+========================= */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+/* =========================
+   UPLOAD
+========================= */
+.upload-box {
+    margin-bottom: 15px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.btn-submit {
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #4caf50, #2e7d32);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+.btn-submit:active {
+    transform: scale(0.97);
+}
+
+/* LINK BUTTON */
+.btn-login-link {
+    display: inline-block;
+
+    text-align: center;
+    text-decoration: none;
+}
+
+/* =========================
+   RESPONSIVE MOBILE
+========================= */
+@media (max-width: 768px) {
+    .container-form {
+        padding: 30px 20px;
+    }
+
+    .form-card {
+        padding: 20px 15px;
+        border-radius: 12px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 16px;
+    }
+
+    label {
+        font-size: 14px;
+    }
+
+    input,
+    select,
+    textarea {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    /* GRID JADI 1 KOLOM */
+    .grid-2 {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    /* BUTTON LEBIH BESAR */
+    .btn-submit {
+        padding: 14px;
+        font-size: 16px;
+    }
+}

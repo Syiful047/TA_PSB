@@ -1,0 +1,241 @@
+/* ========================================
+   CONTAINER
+======================================== */
+
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* ========================================
+   SECTION SEJARAH
+======================================== */
+
+.sejarah-section {
+    margin: 30px 0; /* ⬅️ atas & bawah */
+    background: #ffffff;
+    padding: 45px 70px;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+/* ========================================
+   TITLE
+======================================== */
+
+.sejarah-section h2 {
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: #1b5e20;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.sejarah-section h2::after {
+    content: "";
+    width: 90px;
+    height: 5px;
+    background: linear-gradient(90deg, #22c55e, #facc15);
+    position: absolute;
+    left: 0;
+    bottom: -12px;
+    border-radius: 20px;
+}
+
+/* ========================================
+   TEXT
+======================================== */
+
+.sejarah-section p {
+    font-size: 1rem;
+    line-height: 1.9;
+    margin-bottom: 20px;
+    color: #444;
+    text-align: justify;
+}
+
+/* ========================================
+   IMAGE
+======================================== */
+
+.sejarah-image {
+    margin: 35px 0;
+    text-align: center;
+}
+
+.sejarah-image img {
+    width: 100%;
+    max-width: 1000px;
+    border-radius: 18px;
+    object-fit: cover;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.sejarah-image img:hover {
+    transform: scale(1.02);
+}
+
+.sejarah-image .image-caption {
+    margin-top: 10px;
+    font-size: 0.85rem;
+    color: #777;
+    font-style: italic;
+    text-align: center !important;
+}
+
+/* ========================================
+   TOKOH PONDOK
+======================================== */
+
+.tokoh-section {
+    margin-top: 70px;
+    text-align: center;
+}
+
+.tokoh-section h3 {
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: #1b5e20;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.tokoh-section h3::after {
+    content: "";
+    width: 70%;
+    height: 4px;
+    background: linear-gradient(90deg, #22c55e, #facc15);
+    position: absolute;
+    left: 15%;
+    bottom: -10px;
+    border-radius: 10px;
+}
+
+/* ========================================
+   TOKOH WRAPPER
+======================================== */
+
+.tokoh-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* ========================================
+   TOKOH CARD
+======================================== */
+
+.tokoh-card {
+    width: 300px;
+    background: #fff;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+.tokoh-card:hover {
+    transform: translateY(-8px);
+}
+
+.tokoh-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.tokoh-card h4 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #14532d;
+    margin: 18px 15px 8px;
+}
+
+.tokoh-card p {
+    font-size: 0.90rem;
+    color: #666;
+    padding: 0 18px 25px;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+/* ========================================
+   RESPONSIVE TABLET
+======================================== */
+
+@media (max-width: 992px) {
+    .sejarah-section {
+        padding: 35px 30px;
+    }
+
+    .sejarah-section h2 {
+        font-size: 2rem;
+    }
+
+    .tokoh-card {
+        width: 280px;
+    }
+}
+
+/* ========================================
+   RESPONSIVE MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 12px;
+    }
+
+    .sejarah-section {
+        padding: 28px 18px;
+        border-radius: 14px;
+    }
+
+    .sejarah-section h2 {
+        font-size: 1.7rem;
+        margin-bottom: 28px;
+    }
+
+    .sejarah-section p {
+        font-size: 0.92rem;
+        line-height: 1.8;
+    }
+
+    .sejarah-image img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .tokoh-section {
+        margin-top: 50px;
+    }
+
+    .tokoh-section h3 {
+        font-size: 1.5rem;
+    }
+
+    .tokoh-wrapper {
+        gap: 20px;
+    }
+
+    .tokoh-card {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .tokoh-card img {
+        height: 320px;
+    }
+
+    .tokoh-card h4 {
+        font-size: 1rem;
+    }
+
+    .tokoh-card p {
+        font-size: 0.85rem;
+    }
+}

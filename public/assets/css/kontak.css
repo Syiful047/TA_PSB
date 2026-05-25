@@ -1,0 +1,165 @@
+/* ==========================================================================
+   ===== CONTAINER & SECTION =====
+   ========================================================================== */
+
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.kontak-section {
+    margin: 30px 0;
+    padding: 35px 30px;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Accessibility: screen reader only */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ==========================================================================
+   ===== TITLE & GRID =====
+   ========================================================================== */
+
+.kontak-section h2 {
+    position: relative;
+    font-size: 1.9rem;
+    color: #1b5e20;
+    margin-bottom: 30px;
+}
+
+.kontak-section h2::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, #4caf50, #f8b600);
+}
+
+.kontak-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+/* ==========================================================================
+   ===== INFO KONTAK (KIRI) =====
+   ========================================================================== */
+
+.kontak-info h3 {
+    color: #1b5e20;
+    margin-bottom: 15px;
+}
+
+.kontak-info p {
+    color: #444;
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+}
+
+.kontak-info p i {
+    margin-right: 5px; /* Tambahan kosmetik opsional agar ikon tidak terlalu menempel ke teks */
+}
+
+/* ==========================================================================
+   ===== FORM KIRIM PESAN (KANAN) =====
+   ========================================================================== */
+
+.kontak-form h3 {
+    color: #1b5e20;
+    margin-bottom: 15px;
+}
+
+.kontak-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.kontak-form input,
+.kontak-form textarea {
+    padding: 12px;
+    font-size: 0.9rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+}
+
+.kontak-form textarea {
+    min-height: 100px;
+    resize: none;
+}
+
+.kontak-form input:focus,
+.kontak-form textarea:focus {
+    border-color: #4caf50;
+}
+
+/* Form Button Submit */
+.kontak-form button {
+    background: linear-gradient(135deg, #4caf50, #2e7d32);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.kontak-form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* ==========================================================================
+   ===== GOOGLE MAPS EMBED (Jika Ada) =====
+   ========================================================================== */
+
+.map-container {
+    margin-top: 30px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 300px;
+    border: none;
+}
+
+/* ==========================================================================
+   ===== RESPONSIVE MEDIA QUERIES =====
+   ========================================================================== */
+
+@media (max-width: 768px) {
+    .kontak-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .kontak-section {
+        padding: 25px 18px;
+    }
+
+    .kontak-section h2 {
+        font-size: 1.5rem;
+    }
+
+    .kontak-form input,
+    .kontak-form textarea {
+        font-size: 0.85rem;
+    }
+}

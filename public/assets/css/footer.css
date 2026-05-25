@@ -1,0 +1,278 @@
+/* =========================
+   PREVENT HORIZONTAL SCROLL
+========================= */
+html,
+body {
+    overflow-x: hidden;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    position: relative;
+    background: linear-gradient(135deg, #1b5e20, #195b1d, #124117);
+    color: white;
+    padding: 70px 0 25px;
+    overflow: hidden;
+}
+
+/* EFFECT BACKGROUND */
+footer::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+        circle at top right,
+        rgba(255, 255, 255, 0.08),
+        transparent 35%
+    );
+    pointer-events: none;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.container {
+    position: relative;
+    z-index: 2;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* =========================
+   GRID
+========================= */
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+/* =========================
+   FOOTER COLUMN
+========================= */
+.footer-col {
+    padding: 10px;
+    text-align: left;
+}
+
+.footer-col,
+.footer-col p,
+.footer-col ul {
+    max-width: 100%;
+}
+
+.footer-col p {
+    word-break: break-word;
+}
+
+/* =========================
+   LOGO
+========================= */
+.footer-logo {
+    width: 100%;
+    max-width: 240px;
+    margin-bottom: 20px;
+    display: block;
+    filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.15));
+}
+
+/* =========================
+   TITLE
+========================= */
+.footer-col h4 {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 22px;
+    padding-bottom: 10px;
+    color: #c8f7c5;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.footer-col h4::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 45px;
+    height: 3px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #ffee00, #4caf50);
+}
+
+/* =========================
+   TEXT
+========================= */
+.footer-col p {
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+/* =========================
+   LINKS
+========================= */
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col a {
+    color: rgba(255, 255, 255, 0.88);
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-col a:hover {
+    color: #ffee00;
+    padding-left: 4px;
+}
+
+/* =========================
+   SOCIAL ICONS
+========================= */
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 25px;
+}
+
+.social-icons a {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    color: white;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    background: #ffee00;
+    color: #1b5e20;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   MAP
+========================= */
+.map-container {
+    overflow: hidden;
+    margin-top: 18px;
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 220px;
+    display: block;
+    border: none;
+}
+
+/* =========================
+   COPYRIGHT
+========================= */
+.copyright {
+    text-align: center;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.copyright p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.9rem;
+    letter-spacing: 0.3px;
+}
+
+/* =========================
+   RESPONSIVE TABLET
+========================= */
+@media (max-width: 992px) {
+    footer {
+        padding: 55px 0 20px;
+    }
+
+    .footer-grid {
+        gap: 30px;
+    }
+}
+
+/* =========================
+   RESPONSIVE MOBILE
+========================= */
+@media (max-width: 768px) {
+    footer {
+        padding: 45px 0 18px;
+    }
+
+    .container {
+        padding: 0 16px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+
+        gap: 28px;
+    }
+
+    .footer-col {
+        padding: 0;
+    }
+
+    .footer-logo {
+        max-width: 180px;
+    }
+
+    .footer-col h4 {
+        font-size: 1.1rem;
+
+        margin-bottom: 16px;
+    }
+
+    .footer-col p,
+    .footer-col ul li,
+    .footer-col a {
+        font-size: 0.88rem;
+        line-height: 1.7;
+    }
+
+    .social-icons {
+        gap: 12px;
+    }
+
+    .social-icons a {
+        width: 38px;
+        height: 38px;
+
+        font-size: 0.9rem;
+    }
+
+    .map-container iframe {
+        height: 180px;
+    }
+
+    .copyright {
+        margin-top: 10px;
+        padding-top: 18px;
+    }
+
+    .copyright p {
+        font-size: 0.8rem;
+    }
+}

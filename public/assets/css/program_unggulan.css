@@ -1,0 +1,195 @@
+:root {
+    --primary: #2e7d32;
+    --primary-soft: #f0f7f4;
+    --yellow: #facc15;
+    --yellow-soft: #fef9c3;
+    --text-main: #1b4332;
+    --text-muted: #64748b;
+    --bg-light: #f8fafc;
+    --white: #ffffff;
+    --border: #e2e8f0;
+    --radius: 16px;
+}
+
+.program-section {
+    padding: 80px 0;
+    background-color: var(--white);
+    font-family: "Inter", sans-serif;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* JUDUL TERPUSAT (TANPA GARIS) */
+.section-title {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 50px;
+}
+
+.section-title h2 {
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 15px;
+    letter-spacing: -0.5px;
+}
+
+.section-title p {
+    font-size: 17px;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+/* GRID LAYOUT */
+.program-split-container {
+    display: flex;
+    gap: 30px;
+    align-items: stretch;
+}
+
+.program-column {
+    flex: 1;
+    background: var(--bg-light);
+    padding: 40px 30px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+}
+
+.program-subtitle {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.program-subtitle.yellow-accent {
+    color: var(--yellow);
+}
+
+.program-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    height: 100%;
+}
+
+/* ITEM CARD */
+.program-item-text {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 18px;
+    background: var(--white);
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.02);
+    transition: all 0.3s ease;
+}
+
+.program-item-text:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.04);
+}
+
+.item-icon {
+    width: 44px;
+    height: 44px;
+    background: var(--primary-soft);
+    color: var(--primary);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 18px;
+}
+
+.item-icon.yellow-accent {
+    background: var(--yellow-soft);
+    color: var(--yellow);
+}
+
+.item-info h4 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text-main);
+    margin: 0 0 5px 0;
+}
+
+.item-info p {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* MOBILE RESPONSIVE OPTIMIZATION */
+@media (max-width: 991px) {
+    .program-split-container {
+        flex-direction: column;
+        gap: 20px; /* Jarak antar kotak lebih rapat di tablet/HP */
+    }
+
+    .section-title {
+        margin-bottom: 35px;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 576px) {
+    .program-section {
+        padding: 50px 0; /* Kurangi padding section agar tidak terlalu jauh scrollnya */
+    }
+
+    .container {
+        padding: 0 15px; /* Margin samping lebih tipis di HP */
+    }
+
+    .section-title h2 {
+        font-size: 24px; /* Font judul lebih kecil agar tidak pecah baris */
+    }
+
+    .section-title p {
+        font-size: 15px;
+    }
+
+    .program-column {
+        padding: 25px 15px; /* Padding dalam kotak diperkecil agar konten teks lebih luas */
+        border-radius: 12px;
+    }
+
+    .program-subtitle {
+        font-size: 19px;
+        margin-bottom: 20px;
+    }
+
+    .program-item-text {
+        padding: 12px; /* Padding item diperkecil */
+        gap: 12px;
+    }
+
+    .item-icon {
+        width: 38px; /* Ikon diperkecil sedikit agar tidak makan tempat */
+        height: 38px;
+        font-size: 16px;
+    }
+
+    .item-info h4 {
+        font-size: 15px; /* Nama program lebih kecil sedikit */
+    }
+
+    .item-info p {
+        font-size: 13px; /* Deskripsi lebih kecil agar padat */
+    }
+}

@@ -1,0 +1,60 @@
+/* ===== RESET DASAR ===== */
+/* Mengatur ulang margin dan box-sizing untuk semua elemen */
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Pengaturan dasar untuk font, warna latar, warna teks, dan tinggi baris */
+body {
+    font-family: "Arial", sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Kontainer umum untuk mengatur lebar konten dan menengahkan di halaman */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* =========================
+SMOOTH PAGE TRANSITION
+========================= */
+
+.smoot-content {
+    opacity: 1;
+
+    animation:
+        pageReveal 0.7s cubic-bezier(.22,.61,.36,1);
+
+    transition:
+        opacity 0.35s ease,
+        transform 0.35s ease;
+}
+
+/* SAAT PINDAH HALAMAN */
+.smoot-content.fade-out {
+    opacity: 0;
+
+    transform: translateY(10px);
+}
+
+/* ANIMATION */
+@keyframes pageReveal {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+
+}

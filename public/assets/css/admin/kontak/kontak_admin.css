@@ -1,0 +1,220 @@
+/* ===============================
+   ===== HALAMAN PESAN MASUK =====
+   =============================== */
+/* JUDUL */
+.msg-page .msg-page-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #0f172a;
+}
+
+/* CARD */
+.msg-page .msg-card {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+}
+
+/* WRAPPER TABLE RESPONSIVE */
+.msg-page .msg-table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* TABLE */
+.msg-page .msg-table {
+    margin: 0;
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.msg-page .msg-table thead {
+    background: var(--primary) !important;
+}
+
+.msg-page .msg-table thead th {
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    padding: 14px 16px;
+    border: none;
+    text-transform: uppercase;
+}
+
+/* KOLOM AKSI */
+.msg-page .msg-table th:last-child,
+.msg-page .msg-table td:last-child {
+    text-align: center;
+}
+
+/* BUTTON GROUP */
+.msg-page .btn-action-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* BODY TABLE */
+.msg-page .msg-table tbody tr {
+    border-bottom: 1px solid #f1f5f9;
+    transition: 0.2s ease;
+}
+
+.msg-page .msg-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.msg-page .msg-table tbody td {
+    padding: 20px;
+    vertical-align: middle;
+    font-size: 15px;
+    color: #334155;
+}
+
+.msg-page .msg-text-bold {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.msg-page .msg-table-empty {
+    text-align: center;
+    color: #9ca3af;
+    padding: 30px;
+}
+
+/* BUTTON IKUT BTN_GLOBAL */
+
+/* ========================================
+   ===== MODAL DETAIL PESAN & CONFIRM =====
+   ======================================== */
+.msg-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(15, 23, 42, 0);
+    z-index: 9999;
+    overflow-y: auto;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition:
+        background-color 0.4s ease,
+        opacity 0.4s ease;
+}
+
+/* State ketika modal aktif */
+.msg-modal.msg-show {
+    display: flex;
+    opacity: 1;
+    background-color: rgba(15, 23, 42, 0.6);
+}
+
+.msg-modal-dialog {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px;
+    transform: scale(0.9) translateY(20px);
+    opacity: 0;
+    transition:
+        transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1),
+        opacity 0.3s ease;
+}
+
+.msg-modal.msg-show .msg-modal-dialog {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+}
+
+.msg-modal-content {
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.msg-modal-header {
+    background: var(--primary) !important;
+    color: white;
+    padding: 20px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.msg-modal-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.msg-close-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 0;
+    transition: transform 0.2s;
+}
+.msg-close-btn:hover {
+    transform: scale(1.2);
+}
+
+.msg-modal-body {
+    padding: 24px;
+}
+
+.msg-detail-item {
+    margin-bottom: 16px;
+}
+
+.msg-detail-item label {
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 6px;
+    display: block;
+    font-size: 14px;
+}
+
+.msg-detail-item p {
+    color: #475569;
+    margin: 0;
+    font-size: 15px;
+}
+
+.msg-detail-box {
+    background: #f8fafc;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    color: #475569;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    font-size: 15px;
+}
+
+/* ========================================
+   ===== RESPONSIVE CONFIGURATION =====
+   ======================================== */
+@media (max-width: 768px) {
+    .msg-page .msg-table {
+        min-width: 800px;
+    }
+    .msg-page .msg-page-title {
+        font-size: 24px;
+    }
+}

@@ -1,0 +1,350 @@
+/* =====================
+CONTAINER & CARD
+===================== */
+.status-container {
+    display: flex;
+    justify-content: center;
+    padding: 60px 200px;
+}
+
+.status-card {
+    width: 100%;
+    padding: 30px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* =====================
+TITLE
+===================== */
+.status-card h2 {
+    text-align: center;
+    font-weight: 700;
+    font-size: 30px;
+    color: #2e7d32;
+}
+
+.status-card p {
+    text-align: center;
+    margin-bottom: 18px;
+    color: #666;
+    font-size: 14px;
+}
+
+/* =====================
+FORM
+===================== */
+.form-check {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.form-check input {
+    flex: 1;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.form-check input:focus {
+    border-color: #2e7d32;
+    box-shadow: 0 0 0 2px rgba(46, 125, 50, 0.15);
+    outline: none;
+}
+
+.form-check button {
+    background: linear-gradient(135deg, #4caf50, #2e7d32);
+    color: white;
+    border: none;
+    padding: 14px 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.form-check button:hover {
+    transform: translateY(-1px);
+}
+
+/* =====================
+STATUS
+===================== */
+.status-result {
+    text-align: center;
+    margin-top: 20px;
+    padding: 18px;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+.status-result h3 {
+    margin-bottom: 6px;
+}
+
+.status-proses {
+    background: #fff8e1;
+    border-left: 4px solid #ffc107;
+}
+
+.status-diterima {
+    background: #e8f5e9;
+    border-left: 4px solid #2e7d32;
+}
+
+.status-ditolak {
+    background: #fdecea;
+    border-left: 4px solid #d32f2f;
+}
+
+/* =====================
+DETAIL DATA
+===================== */
+.status-detail {
+    margin-top: 25px;
+    background: #f9fbf9;
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid #eee;
+}
+
+.status-detail h4 {
+    margin-bottom: 12px;
+    font-size: 16px;
+    color: #1b5e20;
+}
+
+/* GRID DATA */
+.detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.detail-grid p {
+    background: #ffffff;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 14px;
+    border: 1px solid #eee;
+}
+
+/* =====================
+ICON
+===================== */
+.status-detail h4 i,
+.status-berkas h4 i {
+    margin-right: 6px;
+    color: #1b5e20;
+}
+
+.berkas-item p i {
+    margin-right: 6px;
+    color: #2e7d32;
+    transition: 0.2s;
+}
+
+.berkas-item:hover p i {
+    transform: scale(1.2);
+}
+
+/* =====================
+BERKAS
+===================== */
+.status-berkas {
+    margin-top: 25px;
+}
+
+.status-berkas h4 {
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #1b5e20;
+}
+
+/* GRID */
+.berkas-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 🔥 samakan biar sejajar */
+    gap: 20px;
+    align-items: stretch; /* 🔥 penting */
+}
+
+/* LEFT */
+.berkas-kiri {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* CARD */
+.berkas-item {
+    background: #ffffff;
+    padding: 30px 0;
+    border-radius: 14px;
+    text-align: center;
+    border: 1px solid #eee;
+    transition: all 0.25s ease;
+}
+
+.berkas-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* TITLE */
+.berkas-item p {
+    font-weight: 600;
+    margin-bottom: 10px;
+    font-size: 15px;
+    color: #333;
+}
+
+/* BUTTON */
+.berkas-item a {
+    display: inline-block;
+    padding: 8px 16px;
+    background: linear-gradient(135deg, #1b5e20, #2e7d32);
+    color: white;
+    border-radius: 8px;
+    font-size: 13px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.berkas-item a:hover {
+    transform: scale(1.05);
+}
+
+/* =====================
+KANAN (FOTO)
+===================== */
+.berkas-kanan {
+    display: flex;
+}
+
+.berkas-kanan .berkas-item {
+    width: 100%; /* 🔥 isi penuh kolom */
+    height: 100%; /* 🔥 ikut tinggi kiri */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+/* FOTO 3:4 */
+.berkas-kanan img {
+    width: 100%;
+    max-width: 220px;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-top: 10px;
+}
+
+/* =====================
+RESPONSIVE
+===================== */
+@media (max-width: 768px) {
+    .status-container {
+        padding: 30px 15px;
+    }
+
+    .status-card {
+        padding: 25px 15px;
+    }
+
+    .status-card h2 {
+        font-size: 18px;
+    }
+
+    .form-check {
+        flex-direction: column;
+    }
+
+    .form-check input,
+    .form-check button {
+        width: 100%;
+    }
+
+    .detail-grid {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .detail-grid p {
+        text-align: left;
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .item-nama {
+        order: 1;
+    }
+    .item-nik {
+        order: 2;
+    }
+
+    .item-ttl {
+        order: 3;
+    }
+    .item-jk {
+        order: 4;
+    }
+
+    .item-ortu {
+        order: 5;
+    }
+    .item-hp {
+        order: 6;
+    }
+
+    .item-pendidikan {
+        order: 7;
+    }
+    .item-alamat {
+        order: 7;
+    }
+
+    /* GRID JADI 1 KOLOM */
+    .berkas-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* FOTO PINDAH KE ATAS */
+    .berkas-kanan {
+        order: -1;
+        justify-content: center; /* 🔥 center horizontal */
+    }
+
+    /* CARD FOTO */
+    .berkas-kanan .berkas-item {
+        width: 100%;
+        max-width: 260px; /* 🔥 biar proporsional */
+        margin: 0 auto; /* 🔥 center */
+    }
+
+    /* GAMBAR */
+    .berkas-kanan img {
+        width: 100%;
+        aspect-ratio: 3 / 4;
+        object-fit: cover;
+        border-radius: 12px;
+    }
+}

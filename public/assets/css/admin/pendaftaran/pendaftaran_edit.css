@@ -1,0 +1,82 @@
+/* =========================================================
+ADMIN EDIT PAGE (ISOLATED STYLE)
+========================================================= */
+
+.admin-edit-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.admin-edit-header h2 {
+    font-size: 28px; /* Ukuran besar huruf judul */
+    font-weight: 700; /* Ketebalan huruf (700 = Bold) */
+    margin-bottom: 1rem; /* Jarak spasi ke bawah (setara mb-4) */
+}
+
+.admin-edit-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: var(--shadow-md);
+    max-width: 500px;
+}
+
+/* INPUT */
+.admin-edit-form-group {
+    margin-bottom: 20px;
+}
+
+.admin-edit-form-group label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.admin-edit-input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+    transition: 0.3s;
+}
+
+.admin-edit-input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-light);
+}
+
+/* BUTTON */
+.admin-edit-action {
+    margin-top: 10px;
+}
+
+.admin-edit-btn {
+    background: var(--primary);
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.admin-edit-btn:hover {
+    background: var(--primary-hover);
+}
+
+/* BACK BUTTON */
+.admin-edit-back {
+    background: #6c757d;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.admin-edit-back:hover {
+    background: #5a6268;
+}
